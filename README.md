@@ -9,10 +9,10 @@ The skill has no package-install requirement. The core workflow is Markdown. Hel
 Ask your agent to use the skill:
 
 ```text
-$ship-or-skip Evaluate this idea: ...
+$ship-or-skip Evaluate this idea and create the artifact folder under artifacts/: ...
 ```
 
-The agent follows `ship-or-skip/SKILL.md`, reads references as needed, performs research when tools are available, and can create an artifact folder for the idea.
+The agent follows `ship-or-skip/SKILL.md`, reads references as needed, performs research when tools are available, creates an artifact folder for the idea, and returns only a short handoff summary in chat.
 
 ## Artifact Folder
 

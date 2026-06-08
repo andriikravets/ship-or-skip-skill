@@ -16,6 +16,8 @@ Do not use this skill for ordinary implementation work unless the user is asking
 
 - Treat the task as one-shot by default. Do not ask follow-up questions unless the input is incoherent or the user explicitly wants an interactive workshop.
 - Infer reasonable assumptions when information is missing, and label those assumptions clearly.
+- For a full evaluation, create a persistent artifact folder in the workspace. The chat response is only a short handoff summary with the artifact path.
+- Produce chat-only output only when the user asks for a quick take, explicitly says not to create files, or the environment cannot write files.
 - Use current web/search sources for market, competitor, pricing, regulatory, and customer-review claims when tools are available.
 - If search is unavailable, say the research is based on provided context and general knowledge, then lower confidence.
 - Compare viable paths before choosing a primary recommendation.
@@ -46,12 +48,15 @@ Do not use this skill for ordinary implementation work unless the user is asking
 6. Score feasibility.
    Read [scoring.md](references/scoring.md). Score seven factors independently. Use `scripts/score_feasibility.py` when factor scores are available as JSON.
 
-7. Deliver the recommendation.
-   End with `Ship`, `Conditional Ship`, or `Skip`, plus the score, main reason, biggest risk, and next action.
+7. Write artifacts.
+   For full evaluations, write the report files under `artifacts/<project-slug>/`. Use [output-contract.md](references/output-contract.md) for file names and content.
+
+8. Deliver the recommendation.
+   Keep the final chat response brief: artifact folder path, verdict, score, main reason, biggest risk, and next action.
 
 ## Artifact Folder
 
-When the user wants files, create a normal folder named from the project title or idea. Do not create a ZIP by default.
+For full evaluations, create a normal folder named from the project title or idea. Do not create a ZIP by default. Do not stop at a short chat summary when file writes are available.
 
 Preferred shape:
 

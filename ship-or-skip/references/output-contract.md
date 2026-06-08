@@ -2,6 +2,8 @@
 
 ## Concise Response
 
+Use this only for quick-take requests, when the user explicitly asks for no files, or when the environment cannot write files.
+
 ```markdown
 ## Verdict
 Conditional Ship - 64/100
@@ -35,7 +37,7 @@ Use these sections in order:
 
 ## Artifact Folder
 
-When creating files, use a folder named from the project title or idea slug:
+For full evaluations, write files to a folder named from the project title or idea slug:
 
 ```text
 artifacts/project-name/
@@ -52,6 +54,21 @@ Files:
 - `06_Product_Strategy.md`
 - `07_Feasibility_Score.md`
 - `manifest.json`
+
+## Final Chat Handoff
+
+After creating the artifact folder, keep the chat response short:
+
+```markdown
+Created: artifacts/project-name/
+
+Verdict: Conditional Ship - 64/100
+Main reason: ...
+Biggest risk: ...
+Next action: ...
+```
+
+Do not paste the full report into chat if the files were created successfully.
 
 ## Strategy Document
 
