@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+artifacts/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example

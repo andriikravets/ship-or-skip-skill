@@ -1,0 +1,37 @@
+{
+  "title": "AI Research Brief Builder",
+  "created_at": "2026-06-08 12:00:00",
+  "updated_at": "2026-06-08 12:30:00",
+  "raw_idea": "A lightweight SaaS that turns messy customer discovery notes into structured market, competitor, customer, tech, and risk briefs for indie founders using AI-assisted development tools.",
+  "constraints": {
+    "team_size": "solo",
+    "development_approach": "indie_hacker",
+    "development_tools": "ai_assisted",
+    "assumptions": [
+      "Founder can ship a simple web app.",
+      "Initial market is indie founders and solo product builders."
+    ]
+  },
+  "feasibility_score": 66,
+  "feasibility_scores": {
+    "market_opportunity": 68,
+    "technical_feasibility": 78,
+    "competitive_position": 55,
+    "resource_alignment": 72,
+    "execution_complexity": 64,
+    "business_model": 62,
+    "risk_profile": 58,
+    "reasoning": "Solid niche opportunity with manageable build complexity, but differentiation and distribution remain the main risks."
+  },
+  "reports": {
+    "market": {"content": "Indie founders increasingly use AI tools for research and execution. The wedge is narrow but reachable through founder communities.", "sources": []},
+    "competitor": {"content": "Alternatives include general-purpose AI chat tools, templates, and research platforms. Differentiation must come from workflow structure and output quality.", "sources": []},
+    "customer": {"content": "Users praise speed and structure in AI research tools but complain about generic outputs, weak sourcing, and lack of decision-ready synthesis.", "sources": []},
+    "tech": {"content": "A solo founder can build an MVP with a simple web app, prompt templates, Markdown export, and optional web research integrations.", "sources": []},
+    "risk": {"content": "Main risks are weak differentiation, low willingness to pay, source quality, and distribution into a crowded AI productivity market.", "sources": []}
+  },
+  "strategy": {
+    "strategy_doc_md": "## Executive Summary\n\nConditional Ship. Start with a narrow founder-research workflow, not a broad AI strategy platform.\n\n## Implementation Recommendations\n\nValidate with manual concierge reports before building the SaaS.",
+    "roadmap_md": "## Phase 1: Validation\n\n- Interview 10 indie founders. Size: S\n- Produce 5 concierge reports. Size: M\n- Test willingness to pay. Size: S"
+  }
+}

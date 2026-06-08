@@ -1,0 +1,7 @@
+interface:
+  display_name: "ShipOrSkip"
+  short_description: "Evaluate product ideas and startup strategy"
+  brand_color: "#2563EB"
+  default_prompt: "Use $ship-or-skip to evaluate this idea and create a Ship, Conditional Ship, or Skip recommendation."
+policy:
+  allow_implicit_invocation: true
