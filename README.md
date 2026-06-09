@@ -9,11 +9,13 @@ The skill has no package-install requirement. The core workflow is Markdown. Hel
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git
+git clone https://github.com/andriikravets/ship-or-skip-skill.git
 cd ship-or-skip-skill
 ```
 
 No `pip install`, `npm install`, virtualenv, API key, or build step is required.
+
+> **Windows:** this repo uses git symlinks for skill discovery. Enable Developer Mode and run `git config --global core.symlinks true` before cloning, or copy the `ship-or-skip/` folder into `.claude/skills/` / `.agents/skills/` manually.
 
 ## Use In Codex
 
@@ -48,7 +50,7 @@ This works because the repo includes:
 Use this when you want `$ship-or-skip` available from any Codex workspace:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
+git clone https://github.com/andriikravets/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
 mkdir -p ~/.agents/skills
 ln -s ~/.local/share/ship-or-skip-skill/ship-or-skip ~/.agents/skills/ship-or-skip
 ```
@@ -87,12 +89,21 @@ This works because the repo includes:
 Use this when you want the skill available outside this repo:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
+git clone https://github.com/andriikravets/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
 mkdir -p ~/.claude/skills
 ln -s ~/.local/share/ship-or-skip-skill/ship-or-skip ~/.claude/skills/ship-or-skip
 ```
 
 Restart Claude Code if the skill does not appear.
+
+### Optional Claude Code Plugin Install
+
+The repo doubles as a Claude Code plugin marketplace:
+
+```text
+/plugin marketplace add andriikravets/ship-or-skip-skill
+/plugin install ship-or-skip@ship-or-skip
+```
 
 ## User Flow
 
@@ -142,6 +153,10 @@ This repo includes discovery symlinks:
 - `.claude/skills/ship-or-skip` for Claude Code project skills
 
 The canonical skill folder is `ship-or-skip/`.
+
+## Security
+
+The workflow is plain Markdown. The three helper scripts are standard-library-only Python: no network calls, no subprocesses, no third-party packages, no credentials. See `SECURITY.md`.
 
 ## License
 

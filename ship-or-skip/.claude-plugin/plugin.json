@@ -1,0 +1,13 @@
+{
+  "name": "ship-or-skip",
+  "version": "0.1.0",
+  "description": "Evaluate startup/product ideas with research roles, strategy roadmap, artifacts, and feasibility scoring.",
+  "author": {
+    "name": "Andrii Kravets",
+    "url": "https://github.com/andriikravets"
+  },
+  "homepage": "https://github.com/andriikravets/ship-or-skip-skill",
+  "repository": "https://github.com/andriikravets/ship-or-skip-skill",
+  "license": "Apache-2.0",
+  "keywords": ["startup", "idea-validation", "market-research", "product-strategy", "feasibility"]
+}

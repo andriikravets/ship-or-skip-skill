@@ -1,0 +1,15 @@
+{
+  "name": "ship-or-skip",
+  "description": "ShipOrSkip: evaluate startup and product ideas into a researched Ship / Conditional Ship / Skip verdict with artifacts and a feasibility score.",
+  "owner": {
+    "name": "Andrii Kravets",
+    "url": "https://github.com/andriikravets"
+  },
+  "plugins": [
+    {
+      "name": "ship-or-skip",
+      "source": "./ship-or-skip",
+      "description": "Evaluate startup/product ideas with research roles, strategy roadmap, artifacts, and feasibility scoring."
+    }
+  ]
+}

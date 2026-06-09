@@ -1,0 +1,27 @@
+name: validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate skill structure
+        shell: bash
+        run: python ship-or-skip/scripts/validate_skill.py ship-or-skip
+      - name: Score sample feasibility input
+        shell: bash
+        run: python ship-or-skip/scripts/score_feasibility.py ship-or-skip/assets/examples/sample-scores.json
+      - name: Write sample artifacts
+        shell: bash
+        run: python ship-or-skip/scripts/write_artifacts.py ship-or-skip/assets/examples/sample-report-input.json --out "$RUNNER_TEMP/artifacts"
