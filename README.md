@@ -4,6 +4,96 @@ ShipOrSkip is an agent skill for evaluating startup, SaaS, app, product, and bus
 
 The skill has no package-install requirement. The core workflow is Markdown. Helper scripts use only Python standard-library modules.
 
+## Quick Install
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git
+cd ship-or-skip-skill
+```
+
+No `pip install`, `npm install`, virtualenv, API key, or build step is required.
+
+## Use In Codex
+
+Start Codex from the cloned repo:
+
+```bash
+cd ship-or-skip-skill
+codex
+```
+
+Then invoke the skill:
+
+```text
+$ship-or-skip Evaluate this idea as a full evaluation.
+
+Create the artifact folder under artifacts/.
+Do not just summarize in chat.
+After writing files, reply only with the folder path, verdict, score, biggest risk, and next action.
+
+Idea:
+...
+```
+
+This works because the repo includes:
+
+```text
+.agents/skills/ship-or-skip -> ../../ship-or-skip
+```
+
+### Optional Global Codex Install
+
+Use this when you want `$ship-or-skip` available from any Codex workspace:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
+mkdir -p ~/.agents/skills
+ln -s ~/.local/share/ship-or-skip-skill/ship-or-skip ~/.agents/skills/ship-or-skip
+```
+
+Restart Codex if the skill does not appear.
+
+## Use In Claude Code
+
+Start Claude Code from the cloned repo:
+
+```bash
+cd ship-or-skip-skill
+claude
+```
+
+Then invoke the skill:
+
+```text
+Use the ship-or-skip skill to evaluate this idea as a full evaluation.
+
+Create the artifact folder under artifacts/.
+After writing files, reply only with the folder path, verdict, score, biggest risk, and next action.
+
+Idea:
+...
+```
+
+This works because the repo includes:
+
+```text
+.claude/skills/ship-or-skip -> ../../ship-or-skip
+```
+
+### Optional Global Claude Code Install
+
+Use this when you want the skill available outside this repo:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ship-or-skip-skill.git ~/.local/share/ship-or-skip-skill
+mkdir -p ~/.claude/skills
+ln -s ~/.local/share/ship-or-skip-skill/ship-or-skip ~/.claude/skills/ship-or-skip
+```
+
+Restart Claude Code if the skill does not appear.
+
 ## User Flow
 
 Ask your agent to use the skill:
